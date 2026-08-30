@@ -1,0 +1,122 @@
+[
+  {
+    "title": "ET Prime Membership",
+    "text": "ET Prime gives you unlimited access to premium articles, expert analysis, and in-depth reports on business and economy. Ideal for professionals and investors who need deep insights beyond regular news.",
+    "category": "subscription",
+    "user_type": "professional"
+  },
+  {
+    "title": "ET Markets Portfolio Tracker",
+    "text": "ET Markets lets you track your stock and mutual fund portfolio in real time. Get live prices, profit and loss statements, and personalized alerts for your holdings all in one place.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "ET Money Mutual Fund Platform",
+    "text": "ET Money allows you to invest in direct mutual funds with zero commission. You can start a SIP, track your investments, and get recommendations based on your financial goals.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "ET Markets Stock Screener",
+    "text": "The ET Markets stock screener helps you filter stocks based on parameters like PE ratio, market cap, dividend yield, and revenue growth. Perfect for investors who do their own research.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "ET Masterclass Personal Finance",
+    "text": "ET Masterclass offers structured online courses on personal finance, investing, and wealth management taught by industry experts. Great for beginners who want to learn systematically.",
+    "category": "education",
+    "user_type": "student"
+  },
+  {
+    "title": "ET Wealth Magazine",
+    "text": "ET Wealth is a weekly publication covering personal finance, tax planning, insurance, and investment strategies. It provides actionable advice for middle class investors managing their own wealth.",
+    "category": "subscription",
+    "user_type": "all"
+  },
+  {
+    "title": "ET Markets Options and Derivatives Tools",
+    "text": "ET Markets provides tools for tracking Nifty and Bank Nifty options including open interest analysis, PCR ratio, and max pain levels. Designed for advanced traders and derivatives investors.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "ET Corporate Events and Summits",
+    "text": "ET organizes premium corporate events like the ET Global Business Summit, ET Awards, and sector-specific conclaves. These are networking opportunities for senior professionals and business leaders.",
+    "category": "events",
+    "user_type": "professional"
+  },
+  {
+    "title": "ET Now Live Market Coverage",
+    "text": "ET Now is the business news channel by Economic Times providing live market updates, expert interviews, and breaking business news throughout the trading day.",
+    "category": "news",
+    "user_type": "all"
+  },
+  {
+    "title": "ET Rise Small Business Platform",
+    "text": "ET Rise is dedicated to startups and small businesses offering news, funding updates, government policy changes, and success stories from Indian entrepreneurs.",
+    "category": "entrepreneurship",
+    "user_type": "professional"
+  },
+  {
+    "title": "ET Markets Mutual Fund Screener",
+    "text": "ET Markets mutual fund screener lets you compare funds by returns, risk rating, expense ratio, and fund manager track record. Filter by category like large cap, ELSS, or liquid funds.",
+    "category": "investing",
+    "user_type": "all"
+  },
+  {
+    "title": "ET Prime Industry Reports",
+    "text": "ET Prime subscribers get access to detailed industry reports covering sectors like banking, pharma, IT, auto, and FMCG. These reports help investors understand sector trends before making investment decisions.",
+    "category": "subscription",
+    "user_type": "investor"
+  },
+  {
+    "title": "ET Masterclass Stock Market Course",
+    "text": "ET Masterclass stock market course covers fundamentals of equity investing, technical analysis basics, and portfolio building. Taught by SEBI registered analysts and experienced fund managers.",
+    "category": "education",
+    "user_type": "student"
+  },
+  {
+    "title": "ET Markets IPO Centre",
+    "text": "ET Markets IPO centre provides all information about upcoming IPOs including GMP, subscription status, allotment dates, and listing estimates. Stay updated on every IPO opportunity in India.",
+    "category": "markets",
+    "user_type": "all"
+  },
+  {
+    "title": "ET Money Insurance Comparison",
+    "text": "ET Money helps you compare term insurance and health insurance plans from top insurers. Get the best coverage at lowest premium with unbiased recommendations based on your age and needs.",
+    "category": "insurance",
+    "user_type": "all"
+  },
+  {
+    "title": "ET Prime Budget Coverage",
+    "text": "ET Prime provides the most comprehensive Union Budget coverage with live updates, expert analysis, sector impact reports, and tax calculation tools to help you understand how the budget affects you.",
+    "category": "news",
+    "user_type": "professional"
+  },
+  {
+    "title": "ET Markets FII DII Data Tracker",
+    "text": "Track daily buying and selling activity of Foreign Institutional Investors and Domestic Institutional Investors on ET Markets. FII and DII flows are key indicators of market direction.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "ET Wealth Tax Planning Tool",
+    "text": "ET Wealth tax planning tool helps you calculate your tax liability and identify investment options to reduce it. Enter your income and existing investments to get personalized tax saving suggestions.",
+    "category": "tax",
+    "user_type": "professional"
+  },
+  {
+    "title": "ET Markets Earnings Calendar",
+    "text": "ET Markets earnings calendar shows upcoming quarterly results of all listed companies. Track revenue estimates, analyst expectations, and actual results to make informed investment decisions.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "ET Money NPS Investment",
+    "text": "ET Money allows you to open and manage your National Pension System account online. Choose your asset allocation between equity and debt and track your retirement corpus growth over time.",
+    "category": "retirement",
+    "user_type": "professional"
+  }
+]

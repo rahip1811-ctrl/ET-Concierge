@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Start SIP as early as possible",
+    "text": "The best time to start a SIP was yesterday, the second best time is today. Even a small SIP of Rs 500 per month started at age 22 will grow more than Rs 5000 per month started at age 32 due to compounding.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "50-30-20 budgeting rule",
+    "text": "Divide your income into three parts. Spend 50 percent on needs like rent and food, 30 percent on wants like entertainment, and save and invest the remaining 20 percent. This simple rule builds financial discipline.",
+    "category": "personal_finance",
+    "user_type": "student"
+  },
+  {
+    "title": "Never invest money you cannot afford to lose in stocks",
+    "text": "Stock markets are volatile. Only invest money that you will not need for at least 3 to 5 years. Keep short term goals money in FDs or debt funds, not in equity.",
+    "category": "risk",
+    "user_type": "all"
+  },
+  {
+    "title": "Rebalance your portfolio every year",
+    "text": "If equity grows too large in your portfolio it increases your risk. Review your asset allocation every 12 months and rebalance by selling some equity and buying debt if needed to maintain your target allocation.",
+    "category": "investing",
+    "user_type": "investor"
+  },
+  {
+    "title": "Buy term insurance before anything else",
+    "text": "If you have dependents, buy a pure term life insurance plan first before any investment. A cover of at least 10 times your annual income is recommended. Term plans are cheap when bought young.",
+    "category": "insurance",
+    "user_type": "professional"
+  },
+  {
+    "title": "Avoid lifestyle inflation when salary increases",
+    "text": "When your salary increases, resist the urge to increase all expenses proportionally. Instead increase your SIP and savings amount first. This is called paying yourself first.",
+    "category": "personal_finance",
+    "user_type": "professional"
+  },
+  {
+    "title": "Use ELSS to save tax and grow wealth",
+    "text": "ELSS or Equity Linked Saving Scheme gives you tax deduction under 80C up to Rs 1.5 lakh and has the shortest lock in period of 3 years among all 80C options. It also has the potential for highest returns.",
+    "category": "tax",
+    "user_type": "all"
+  },
+  {
+    "title": "Do not withdraw PF before retirement",
+    "text": "Provident Fund is your retirement corpus. Withdrawing it for short term needs destroys long term wealth. If you need money urgently, explore personal loans or liquid funds instead.",
+    "category": "retirement",
+    "user_type": "professional"
+  },
+  {
+    "title": "Track every expense for one month",
+    "text": "Most people are shocked when they see where their money actually goes. Use any free app to track every expense for 30 days. This single exercise helps identify and cut unnecessary spending.",
+    "category": "personal_finance",
+    "user_type": "student"
+  },
+  {
+    "title": "Keep debt to income ratio below 40 percent",
+    "text": "Your total EMIs should not exceed 40 percent of your monthly take home salary. If EMIs are higher you are over leveraged and any income disruption can cause serious financial stress.",
+    "category": "debt",
+    "user_type": "professional"
+  },
+  {
+    "title": "Invest in NPS for additional tax benefit",
+    "text": "National Pension System gives an additional Rs 50000 tax deduction under section 80CCD over and above the Rs 1.5 lakh 80C limit. It is a good way to build retirement corpus while saving tax.",
+    "category": "tax",
+    "user_type": "professional"
+  },
+  {
+    "title": "Diversify across asset classes not just stocks",
+    "text": "True diversification means having equity, debt, gold, and real estate in your portfolio. Many investors think buying 10 different stocks is diversification but it is still 100 percent equity risk.",
+    "category": "investing",
+    "user_type": "investor"
+  },
+  {
+    "title": "Set financial goals before investing",
+    "text": "Before investing, write down your goals with amounts and timelines. Short term goals under 3 years need safe instruments. Long term goals above 7 years can take more equity risk for higher returns.",
+    "category": "personal_finance",
+    "user_type": "all"
+  },
+  {
+    "title": "Avoid timing the market",
+    "text": "Even the best investors cannot consistently predict market highs and lows. Time in the market always beats timing the market. Stay invested through market cycles and let compounding do the work.",
+    "category": "investing",
+    "user_type": "all"
+  },
+  {
+    "title": "Keep 3 months expenses in liquid fund",
+    "text": "Liquid mutual funds give better returns than savings accounts and can be redeemed in 1 working day. Park your emergency fund in a liquid fund instead of letting it sit idle in a savings account.",
+    "category": "personal_finance",
+    "user_type": "all"
+  },
+  {
+    "title": "Review your insurance coverage every year",
+    "text": "As your income and family responsibilities grow, your insurance needs change. Review your term cover and health cover every year and increase them if your lifestyle or dependents have changed.",
+    "category": "insurance",
+    "user_type": "professional"
+  },
+  {
+    "title": "Use step up SIP to grow investments faster",
+    "text": "A step up SIP automatically increases your monthly investment amount by a fixed percentage every year. Increasing your SIP by just 10 percent annually can double your final corpus compared to a flat SIP.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "Avoid taking loans for depreciating assets",
+    "text": "Taking a loan to buy a phone, TV, or vacation is a wealth destroyer. These items lose value immediately while you keep paying interest. Only take loans for appreciating assets like property or education.",
+    "category": "debt",
+    "user_type": "student"
+  },
+  {
+    "title": "Nominate beneficiaries for all investments",
+    "text": "Add nominees to your bank accounts, mutual funds, demat account, insurance policies, and PF. Without nomination, your family will face legal hurdles to claim your money in case of an emergency.",
+    "category": "personal_finance",
+    "user_type": "professional"
+  },
+  {
+    "title": "Invest in yourself before anything else",
+    "text": "Upgrading your skills increases your earning potential which is your biggest financial asset. Every rupee invested in learning can give returns of 10x or more through higher salary and better opportunities.",
+    "category": "personal_finance",
+    "user_type": "student"
+  }
+]

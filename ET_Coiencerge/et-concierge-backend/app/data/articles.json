@@ -1,0 +1,182 @@
+[
+  {
+    "title": "How to start SIP investing",
+    "text": "A Systematic Investment Plan or SIP allows you to invest a fixed amount regularly in mutual funds. It is ideal for beginners who want to build wealth gradually without timing the market. Even Rs 500 per month can grow significantly over 10 years.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "Understanding Nifty 50 index funds",
+    "text": "Nifty 50 index funds track the top 50 companies on the NSE. They offer diversified exposure to large-cap Indian equities with low expense ratios, making them a core holding for most portfolios.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "Tax saving under Section 80C",
+    "text": "Section 80C of the Income Tax Act allows deductions up to Rs 1.5 lakh per year. Instruments like ELSS mutual funds, PPF, and LIC premiums qualify under this section and help reduce your tax liability.",
+    "category": "tax",
+    "user_type": "professional"
+  },
+  {
+    "title": "What is a mutual fund and how does it work",
+    "text": "A mutual fund pools money from many investors and invests it in stocks, bonds, or other assets. A fund manager handles all decisions. This is perfect for beginners who do not want to pick stocks themselves.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "How to read a stock chart for beginners",
+    "text": "Stock charts show price movement over time. Key things to look for are support and resistance levels, volume, and moving averages. Candlestick charts are the most popular format used by traders.",
+    "category": "markets",
+    "user_type": "student"
+  },
+  {
+    "title": "Portfolio diversification strategies",
+    "text": "Diversification means spreading your investments across different asset classes like equity, debt, gold, and real estate. This reduces risk because when one asset falls, others may hold steady or rise.",
+    "category": "investing",
+    "user_type": "investor"
+  },
+  {
+    "title": "Understanding FD vs mutual funds",
+    "text": "Fixed deposits give guaranteed but lower returns around 6 to 7 percent. Mutual funds carry more risk but can give 10 to 15 percent over long periods. For long term goals, mutual funds often outperform FDs.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "How to file ITR online",
+    "text": "Income Tax Return filing is mandatory if your income exceeds the basic exemption limit. You can file ITR on the income tax portal. Choose the correct ITR form based on your income sources.",
+    "category": "tax",
+    "user_type": "professional"
+  },
+  {
+    "title": "What is Sensex and how is it calculated",
+    "text": "Sensex is the benchmark index of the Bombay Stock Exchange consisting of 30 large companies. It is calculated using the free float market capitalization method and reflects overall market sentiment.",
+    "category": "markets",
+    "user_type": "all"
+  },
+  {
+    "title": "Emergency fund basics for young professionals",
+    "text": "An emergency fund should cover 3 to 6 months of your expenses. Keep it in a liquid instrument like a savings account or liquid mutual fund. Never invest your emergency fund in stocks.",
+    "category": "personal_finance",
+    "user_type": "professional"
+  },
+  {
+    "title": "Introduction to stock market for students",
+    "text": "The stock market is a place where shares of companies are bought and sold. When you buy a share you become a part owner of that company. Stock prices go up when company performance improves.",
+    "category": "markets",
+    "user_type": "student"
+  },
+  {
+    "title": "How inflation affects your savings",
+    "text": "Inflation reduces the purchasing power of money over time. If inflation is 6 percent and your savings account gives 4 percent, you are actually losing money in real terms. Investing is necessary to beat inflation.",
+    "category": "personal_finance",
+    "user_type": "all"
+  },
+  {
+    "title": "Gold as an investment option",
+    "text": "Gold is considered a safe haven investment especially during economic uncertainty. You can invest in gold through digital gold, sovereign gold bonds, or gold ETFs instead of buying physical gold.",
+    "category": "investing",
+    "user_type": "investor"
+  },
+  {
+    "title": "Understanding credit score and how to improve it",
+    "text": "A credit score above 750 is considered good in India. Pay your EMIs and credit card bills on time, keep credit utilization below 30 percent, and avoid applying for too many loans to maintain a healthy score.",
+    "category": "personal_finance",
+    "user_type": "professional"
+  },
+  {
+    "title": "What is compound interest and why it matters",
+    "text": "Compound interest means earning interest on your interest. Starting early is the key. Rs 10000 invested at 12 percent for 20 years grows to Rs 96000 while waiting 10 years gives only Rs 31000.",
+    "category": "personal_finance",
+    "user_type": "student"
+  },
+  {
+    "title": "How RBI repo rate affects your loans and investments",
+    "text": "When RBI increases the repo rate, banks borrow money at higher rates and pass this on to customers as higher loan interest rates. Fixed deposit rates also tend to rise. Equity markets often react negatively to rate hikes.",
+    "category": "markets",
+    "user_type": "all"
+  },
+  {
+    "title": "What is a demat account and how to open one",
+    "text": "A demat account holds your shares in electronic form. You need a demat account and a trading account to buy and sell stocks in India. You can open one free with Zerodha, Groww, or Upstox in under 15 minutes.",
+    "category": "markets",
+    "user_type": "student"
+  },
+  {
+    "title": "Large cap vs mid cap vs small cap stocks explained",
+    "text": "Large cap stocks are top 100 companies by market cap — stable but slower growth. Mid cap are companies ranked 101 to 250 — higher growth potential with moderate risk. Small cap are ranked below 250 — highest risk and highest return potential.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "How to invest in US stocks from India",
+    "text": "You can invest in US stocks like Apple, Google, and Tesla from India through platforms like INDmoney, Vested, or Groww. The LRS limit allows Indians to remit up to 250000 USD per year for overseas investments.",
+    "category": "investing",
+    "user_type": "investor"
+  },
+  {
+    "title": "What is expense ratio in mutual funds",
+    "text": "Expense ratio is the annual fee charged by a mutual fund to manage your money. A fund with 0.5 percent expense ratio charges Rs 500 per year on Rs 1 lakh invested. Direct plans have lower expense ratios than regular plans.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "Understanding capital gains tax on investments",
+    "text": "Short term capital gains on equity held less than 1 year are taxed at 15 percent. Long term capital gains above Rs 1 lakh are taxed at 10 percent. Debt fund gains are added to income and taxed at slab rate.",
+    "category": "tax",
+    "user_type": "investor"
+  },
+  {
+    "title": "How to build a passive income stream",
+    "text": "Passive income can come from dividend stocks, rental income, peer to peer lending, or systematic withdrawal plans from mutual funds. Building passive income requires upfront capital and patience but gives financial freedom over time.",
+    "category": "investing",
+    "user_type": "professional"
+  },
+  {
+    "title": "What is a bond and how does it work",
+    "text": "A bond is a loan you give to a company or government. They pay you fixed interest called coupon payments and return your principal at maturity. Bonds are safer than stocks but give lower returns.",
+    "category": "investing",
+    "user_type": "student"
+  },
+  {
+    "title": "How to analyze a company before investing",
+    "text": "Look at revenue growth, profit margins, debt levels, return on equity, and management quality. Compare PE ratio with industry peers. Read the annual report and understand the business model before investing.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "What is IPO and should you invest in it",
+    "text": "An IPO or Initial Public Offering is when a company sells its shares to the public for the first time. IPOs can give listing gains but are also risky. Research the company fundamentals before applying for any IPO.",
+    "category": "markets",
+    "user_type": "all"
+  },
+  {
+    "title": "How to save money on a student budget",
+    "text": "Track every expense, cook at home, use student discounts, avoid EMIs, and put even Rs 500 per month in a savings account. Small savings habits formed early lead to big wealth later in life.",
+    "category": "personal_finance",
+    "user_type": "student"
+  },
+  {
+    "title": "What is health insurance and why you need it",
+    "text": "Health insurance covers hospitalization costs and medical expenses. A single medical emergency can wipe out years of savings. Buy a minimum Rs 5 lakh individual cover before investing in anything else.",
+    "category": "insurance",
+    "user_type": "all"
+  },
+  {
+    "title": "Understanding the power of asset allocation",
+    "text": "Asset allocation means deciding how much of your money goes into equity, debt, and gold. A common rule is subtract your age from 100 to get your equity percentage. A 25 year old should have 75 percent in equity.",
+    "category": "investing",
+    "user_type": "investor"
+  },
+  {
+    "title": "How to use ET Markets for stock research",
+    "text": "ET Markets provides free tools for stock research including financials, peer comparison, shareholding patterns, and analyst ratings. Use the screener to filter stocks based on your investment criteria.",
+    "category": "markets",
+    "user_type": "investor"
+  },
+  {
+    "title": "What is systematic withdrawal plan SWP",
+    "text": "SWP allows you to withdraw a fixed amount from your mutual fund every month. It is ideal for retirees who need regular income. The remaining amount continues to grow in the fund.",
+    "category": "investing",
+    "user_type": "professional"
+  }
+]
